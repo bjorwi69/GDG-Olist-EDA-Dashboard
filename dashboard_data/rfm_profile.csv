@@ -1,0 +1,5 @@
+cluster,n_pelanggan,recency_median,frequency_rata2,monetary_median,monetary_total,porsi_pelanggan_%,porsi_pendapatan_%,segmen
+0,32249,264.0,1.0,200.6,9621025.2,34.0,61.1,"Lama, belanja besar"
+1,2888,206.0,2.1,225.5,890534.1,3.0,5.7,Pelanggan berulang
+2,17742,46.0,1.0,104.4,2359414.4,18.7,15.0,"Baru, belanja kecil"
+3,42110,279.0,1.0,65.8,2868163.3,44.3,18.2,"Lama, belanja kecil"

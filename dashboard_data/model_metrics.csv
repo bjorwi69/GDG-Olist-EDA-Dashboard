@@ -1,0 +1,4 @@
+model,ROC-AUC,precision,recall,F1
+Logistic Regression,0.737,0.29,0.578,0.386
+Random Forest,0.753,0.391,0.525,0.448
+Random Forest tanpa fitur waktu kirim,0.629,0.202,0.434,0.275
