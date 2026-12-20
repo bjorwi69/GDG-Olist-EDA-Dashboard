@@ -1,8 +1,4 @@
-"""Dashboard analisis Olist E-Commerce (2016-2018).
-
-Jalankan:  streamlit run dashboard.py
-Data dibuat oleh notebook ML_Nama_Kamu.ipynb dan disimpan di folder dashboard_data/.
-"""
+"""Dashboard analisis Olist E-Commerce (2016-2018)."""
 from pathlib import Path
 
 import numpy as np
